@@ -16,7 +16,7 @@ O **CondoAccess API** nasceu da experiência prática na rotina real de uma port
 
 ## 📐 Modelo de Domínio (Diagrama de Classes UML)
 
-![Diagrama de Classes UML - CondoAccess API](docs/uml-diagram.png)
+![Diagrama de Classes UML - CondoAccess API](docs/uml-diagrama.png)
 
 ---
 
